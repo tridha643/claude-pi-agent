@@ -1,6 +1,6 @@
 import type { Register } from 'claude-code'
 
-const MODEL = 'openai/gpt-6-astra'
+const MODEL = 'openai/gpt-6.3-astra:high'
 
 // turnId -> the pi agent's id and the prompt its turn started with
 const runs = new Map<string, { agentId: string; text: string }>()
